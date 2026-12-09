@@ -190,3 +190,4 @@ def generer_animation(ui):
     finally:
         # Ferme le bloc CTRL+Z pour regrouper toutes les modifs et pouvoir faire undo one shot
         cmds.undoInfo(closeChunk=True)
+# correction

@@ -322,3 +322,4 @@ class AnimationAleatoire(QWidget):
         layout.addWidget(self.bouton_generation)                        # Affiche le bouton
         self.bouton_generation.clicked.connect(self.lancer_generation)  # Connecte le bouton
 
+# correction
